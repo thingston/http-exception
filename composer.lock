@@ -3415,16 +3415,16 @@
         },
         {
             "name": "thingston/coverage-check",
-            "version": "v1.1.345",
+            "version": "v1.1.346",
             "source": {
                 "type": "git",
                 "url": "https://github.com/thingston/coverage-check.git",
-                "reference": "3da3bf369b1007bcc0759a7ba4d0c192a1f64038"
+                "reference": "ba68cb972417e9b6b81bc26ab8e668c2dfa6125a"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/thingston/coverage-check/zipball/3da3bf369b1007bcc0759a7ba4d0c192a1f64038",
-                "reference": "3da3bf369b1007bcc0759a7ba4d0c192a1f64038",
+                "url": "https://api.github.com/repos/thingston/coverage-check/zipball/ba68cb972417e9b6b81bc26ab8e668c2dfa6125a",
+                "reference": "ba68cb972417e9b6b81bc26ab8e668c2dfa6125a",
                 "shasum": ""
             },
             "require": {
@@ -3470,8 +3470,8 @@
                 "issues": "https://github.com/thingston/coverage-check/issues",
                 "source": "https://github.com/thingston/coverage-check"
             },
-            "time": "2026-11-28T12:12:45+00:00",
-            "published-time": "2026-11-28T12:12:51+00:00"
+            "time": "2026-11-29T12:26:45+00:00",
+            "published-time": "2026-11-29T12:26:51+00:00"
         }
     ],
     "aliases": [],
