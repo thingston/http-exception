@@ -2577,16 +2577,16 @@
         },
         {
             "name": "squizlabs/php_codesniffer",
-            "version": "3.13.6",
+            "version": "3.13.7",
             "source": {
                 "type": "git",
                 "url": "https://github.com/PHPCSStandards/PHP_CodeSniffer.git",
-                "reference": "4c378e1a528ea066890fc2397cbdd2f94eb2fc91"
+                "reference": "d655d7de448273a19d999ed0a5101877848a513e"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/PHPCSStandards/PHP_CodeSniffer/zipball/4c378e1a528ea066890fc2397cbdd2f94eb2fc91",
-                "reference": "4c378e1a528ea066890fc2397cbdd2f94eb2fc91",
+                "url": "https://api.github.com/repos/PHPCSStandards/PHP_CodeSniffer/zipball/d655d7de448273a19d999ed0a5101877848a513e",
+                "reference": "d655d7de448273a19d999ed0a5101877848a513e",
                 "shasum": ""
             },
             "require": {
@@ -2652,8 +2652,8 @@
                     "type": "thanks_dev"
                 }
             ],
-            "time": "2026-08-06T00:17:32+00:00",
-            "published-time": "2026-08-06T01:05:02+00:00"
+            "time": "2026-12-31T10:07:41+00:00",
+            "published-time": "2026-12-31T10:15:47+00:00"
         },
         {
             "name": "symfony/console",
@@ -3415,16 +3415,16 @@
         },
         {
             "name": "thingston/coverage-check",
-            "version": "v1.1.349",
+            "version": "v1.1.350",
             "source": {
                 "type": "git",
                 "url": "https://github.com/thingston/coverage-check.git",
-                "reference": "fb9fc1fcb63719dddb43f3245737aa652d3bf67f"
+                "reference": "25d6f3cdf9b28007366a7968f294f0b46a08cda9"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/thingston/coverage-check/zipball/fb9fc1fcb63719dddb43f3245737aa652d3bf67f",
-                "reference": "fb9fc1fcb63719dddb43f3245737aa652d3bf67f",
+                "url": "https://api.github.com/repos/thingston/coverage-check/zipball/25d6f3cdf9b28007366a7968f294f0b46a08cda9",
+                "reference": "25d6f3cdf9b28007366a7968f294f0b46a08cda9",
                 "shasum": ""
             },
             "require": {
@@ -3470,8 +3470,8 @@
                 "issues": "https://github.com/thingston/coverage-check/issues",
                 "source": "https://github.com/thingston/coverage-check"
             },
-            "time": "2026-12-16T14:46:11+00:00",
-            "published-time": "2026-12-16T14:46:17+00:00"
+            "time": "2026-12-30T11:09:41+00:00",
+            "published-time": "2026-12-30T11:09:47+00:00"
         }
     ],
     "aliases": [],
